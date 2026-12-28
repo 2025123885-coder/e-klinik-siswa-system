@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/student_appointments.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/mo_mc.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/controller/StudentServlet.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/admin_mc.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/dao/RegisterDao.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/controller/RegisterServlet.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/bean/ConsultationBean.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/bean/AppointmentBean.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/admin_appointments.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/dao/AuditLogDao.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/mo_diagnoses.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/mo_queue.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/student_overview.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/controller/AdminServlet.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/mo_overview.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/util/DBConnection.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/style.css</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/dao/ConsultationDao.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/admin_history.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/bean/MedicineBean.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/bean/AuditLogBean.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/dao/MedicineDao.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/registration.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/login.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/mo_archive.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/controller/MoServlet.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/bean/UserBean.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/index.html</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/controller/LogoutServlet.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/bean/McBean.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/admin_overview.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/dao/AppointmentDao.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/student_history.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/student_mc.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/student_archive.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/dao/MCDao.java</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/web/admin_archive.jsp</file>
+            <file>file:/C:/Users/Admin/Documents/NetBeansProjects/EKlinik-Siswa/src/java/dao/LoginDao.java</file>
+        </group>
+    </open-files>
+</project-private>

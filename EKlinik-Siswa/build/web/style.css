@@ -1,0 +1,326 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Dec 27, 2026, 12:32:36 AM
+    Author     : Admin
+*/
+
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+background-color: #f8fafc;
+color: #334155;
+padding: 24px;
+min-height: 100vh;
+}
+
+.container {
+max-width: 1100px;
+margin: 0 auto;
+background: #ffffff;
+border-radius: 12px;
+box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+overflow: hidden;
+border: 1px solid #e2e8f0;
+}
+
+.auth-wrapper {
+max-width: 440px;
+margin: 36px auto;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 24px;
+border-bottom: 1px solid #e2e8f0;
+gap: 12px;
+flex-wrap: wrap;
+}
+
+header.auth-header {
+flex-direction: column;
+justify-content: center;
+text-align: center;
+gap: 10px;
+padding: 28px 24px 22px;
+background: #ffffff;
+}
+
+.brand {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.logo-box {
+width: 64px;
+height: 64px;
+border-radius: 50%;
+overflow: hidden;
+flex-shrink: 0;
+}
+
+header.auth-header .logo-box {
+width: 116px;
+height: 116px;
+}
+
+.logo-box svg,
+.logo-box img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+.brand-title h1 {
+font-size: 1.35rem;
+color: #0f172a;
+font-weight: 700;
+}
+
+.brand-title p {
+font-size: 0.9rem;
+color: #64748b;
+margin-top: 3px;
+}
+
+nav {
+display: flex;
+gap: 16px;
+padding: 0 24px;
+border-bottom: 1px solid #e2e8f0;
+background: #f1f5f9;
+overflow-x: auto;
+align-items: center;
+}
+
+nav a {
+padding: 14px 0;
+text-decoration: none;
+color: #64748b;
+font-size: 0.9rem;
+font-weight: 500;
+white-space: nowrap;
+}
+
+nav a.active {
+color: #2563eb;
+border-bottom: 2px solid #2563eb;
+}
+
+nav a.logout-link {
+color: #dc2626;
+margin-left: auto;
+}
+
+.content {
+padding: 24px 28px 28px;
+}
+
+.form-group {
+margin-bottom: 16px;
+}
+
+label {
+display: block;
+font-size: 0.9rem;
+font-weight: 600;
+margin-bottom: 7px;
+color: #0f172a;
+}
+
+input,
+select,
+textarea {
+width: 100%;
+padding: 12px 14px;
+border: 1px solid #cbd5e1;
+border-radius: 8px;
+background: #ffffff;
+color: #334155;
+font-size: 0.94rem;
+}
+
+input::placeholder {
+color: #94a3b8;
+}
+
+button {
+background: #2563eb;
+color: #ffffff;
+border: none;
+padding: 12px 18px;
+border-radius: 8px;
+cursor: pointer;
+font-weight: 600;
+font-size: 0.95rem;
+}
+
+button.btn-full {
+width: 100%;
+margin-top: 4px;
+}
+
+.quick-portals {
+margin-top: 18px;
+padding-top: 16px;
+border-top: 1px solid #e2e8f0;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 10px;
+}
+
+.quick-portals button {
+padding: 10px 8px;
+font-size: 0.82rem;
+font-weight: 700;
+background: #f8fafc;
+color: #0f172a;
+border: 1px solid #cbd5e1;
+border-radius: 8px;
+}
+
+.auth-footer {
+text-align: center;
+margin-top: 18px;
+font-size: 0.92rem;
+color: #334155;
+}
+
+.auth-footer a {
+color: #2563eb;
+font-weight: 600;
+text-decoration: underline;
+}
+
+.notice-box {
+padding: 12px 14px;
+border-radius: 8px;
+margin-bottom: 16px;
+font-size: 0.88rem;
+font-weight: 500;
+border: 1px solid #bfdbfe;
+background: #eff6ff;
+color: #1e40af;
+}
+
+.notice-box.error {
+border-color: #fecaca;
+background: #fef2f2;
+color: #991b1b;
+}
+
+.welcome-banner {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 12px;
+flex-wrap: wrap;
+padding: 14px 18px;
+border-radius: 8px;
+background: #f8fafc;
+border: 1px solid #e2e8f0;
+border-left: 4px solid #2563eb;
+margin-bottom: 18px;
+}
+
+.user-badge {
+background: #e2e8f0;
+color: #0f172a;
+padding: 6px 12px;
+border-radius: 20px;
+font-size: 0.85rem;
+font-weight: 700;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 16px;
+}
+
+.card {
+background: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 8px;
+padding: 20px;
+margin-bottom: 20px;
+}
+
+.metric {
+font-size: 1.5rem;
+font-weight: bold;
+margin-top: 6px;
+color: #0f172a;
+}
+
+.metric.success { color: #16a34a; }
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+}
+
+th,
+td {
+border: 1px solid #e2e8f0;
+padding: 10px;
+text-align: left;
+font-size: 0.85rem;
+}
+
+th {
+background: #f8fafc;
+color: #0f172a;
+font-weight: 600;
+}
+
+@media (max-width: 768px) {
+body {
+padding: 12px;
+}
+
+.quick-portals {
+    grid-template-columns: 1fr;
+}
+
+td:last-child,
+.actions-cell {
+    white-space: nowrap;
+}
+
+.inline-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.actions-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+}
+
+.actions-group button,
+.inline-form button {
+    white-space: nowrap;
+    padding: 6px 12px;
+}
+
+
+}
+
