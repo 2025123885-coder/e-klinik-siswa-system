@@ -61,7 +61,7 @@ String errorMessage = (String) request.getAttribute("errorMessage");
                 </div>
                 <div class="form-group">
                     <label for="gradYear">Graduation Year</label>
-                    <input type="number" id="gradYear" name="gradYear" min="2024" max="2035" required placeholder="e.g. 2027">
+                    <input type="number" id="gradYear" name="gradYear" min="2028" max="2035" required placeholder="e.g. 2027">
                 </div>
                 <div class="form-group">
                     <label for="password">Password</label>

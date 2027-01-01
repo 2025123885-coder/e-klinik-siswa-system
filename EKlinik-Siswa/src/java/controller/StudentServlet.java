@@ -1,7 +1,7 @@
 /*
-- To change this license header, choose License Headers in Project Properties.
-- To change this template file, choose Tools | Templates
-- and open the template in the editor.
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
  */
 package controller;
 
@@ -24,7 +24,7 @@ import javax.servlet.http.HttpSession;
 
 /**
  *
-- @author Admin
+ * @author Admin
  */
 public class StudentServlet extends HttpServlet {
 
@@ -229,11 +229,13 @@ public class StudentServlet extends HttpServlet {
         }
 
         int activeMcDays = 0;
-        String mcSql = "SELECT COALESCE(SUM(mc.MED_CERT_DAYS), 0) "
+        String mcSql = "SELECT mc.MED_CERT_DAYS "
                 + "FROM APP.MEDICAL_CERTIFICATE mc "
                 + "JOIN APP.CONSULTATION c ON mc.CONSULTATION_ID = c.CONSULTATION_ID "
                 + "JOIN APP.APPOINTMENT a ON c.APPT_ID = a.APPT_ID "
-                + "WHERE a.STUDENT_ID = ?";
+                + "WHERE a.STUDENT_ID = ? "
+                + "ORDER BY mc.MED_CERT_ID DESC "
+                + "FETCH FIRST 1 ROW ONLY";
         try (PreparedStatement ps = conn.prepareStatement(mcSql)) {
             ps.setString(1, studentId);
             try (ResultSet rs = ps.executeQuery()) {
